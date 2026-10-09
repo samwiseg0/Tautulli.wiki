@@ -95,6 +95,21 @@ Tautulli can be installed on most Linux distribution using a Snap.
 1. Install Tautulli: `sudo snap install tautulli`
 1. Tautulli will be loaded in your browser or listening on http://localhost:8181/
 
+Tautulli is also available as a Flatpak.
+
+1. Install Flatpak and add the Flathub remote: https://flatpak.org/setup/
+1. Download the latest `Tautulli-linux-<tag>-x86_64.flatpak` (or `Tautulli-linux-<tag>-aarch64.flatpak`) from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
+1. Install Tautulli: `flatpak install --user Tautulli-linux-<tag>-x86_64.flatpak`
+1. Start Tautulli from the "Tautulli" entry in your application menu or run `flatpak run com.tautulli.Tautulli`
+    * On a headless machine add `--nolaunch` to the command or disable Settings > Web Interface > Launch Browser on Startup.
+1. Tautulli will be loaded in your browser or listening on http://localhost:8181/
+
+#### Note:
+
+* The built-in updater is disabled in the Flatpak. To update Tautulli download the new `.flatpak` file and run the same `flatpak install --user` command again.
+* To uninstall Tautulli run `flatpak uninstall --user com.tautulli.Tautulli`. Add `--delete-data` to also delete your config and database in `~/.var/app/com.tautulli.Tautulli/data`.
+* The Flatpak cannot access the host file system. To let Tautulli read a host folder (e.g. the Plex Media Server Logs Folder or a custom scripts folder) run `flatpak override --user --filesystem=/path/to/folder:ro com.tautulli.Tautulli`
+
 <details>
 <summary>Alternate installation instructions</summary>
 

@@ -105,6 +105,25 @@ If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 
 Refer to the main [[Installation]] instructions.
 
+For the Flatpak, use a systemd user service.
+
+1. Create `~/.config/systemd/user/tautulli.service` with the following contents:
+    ```
+    [Unit]
+    Description=Tautulli
+    After=network-online.target
+
+    [Service]
+    ExecStart=/usr/bin/flatpak run com.tautulli.Tautulli --nolaunch
+    Restart=on-failure
+
+    [Install]
+    WantedBy=default.target
+    ```
+1. Reload systemd: `systemctl --user daemon-reload`
+1. Enable and start the service: `systemctl --user enable --now tautulli`
+1. Start the service at boot without a login: `sudo loginctl enable-linger $USER`
+
 <details>
 <summary>Deprecated instructions</summary>
 

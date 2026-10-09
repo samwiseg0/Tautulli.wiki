@@ -59,6 +59,13 @@ Download and run the latest macOS `.pkg` installer from the [GitHub Releases pag
 
 * Note: The `.pkg` installer requires macOS 11 (Big Sur) or newer. For macOS 10.15 (Catalina) and older please use the alternate installation instructions below.
 
+Tautulli is also available via [Homebrew](https://brew.sh/).
+
+* Open a terminal and run `brew install --cask tautulli/tap/tautulli`.
+* The installer shows a dialog near the end. Click through it, or `brew` will keep waiting.
+* To update Tautulli run `brew upgrade --cask tautulli`.
+* To uninstall Tautulli run `brew uninstall --cask tautulli`. Add `--zap` to also delete your Tautulli config and database in `~/Library/Application Support/Tautulli`.
+
 <details>
 <summary>Alternate installation instructions</summary>
 
